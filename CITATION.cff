@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it as below."
+title: "gamai-evals — eval-only harness with frozen manifests and per-item JSONL"
+version: "1.0.0"
+date-released: 2026-12-01
+authors:
+  - family-names: "Šuster"
+    given-names: "Renato"
+    affiliation: "GAMA TRADE d.o.o., Bosnia and Herzegovina"
+license: MIT
+repository-code: "https://github.com/gamai-io/gamai-evals"
+url: "https://gamai.io/benchmarks"
+keywords:
+  - GUI grounding
+  - benchmark
+  - reproducibility
+  - AI agents
