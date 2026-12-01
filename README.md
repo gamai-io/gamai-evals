@@ -1,5 +1,7 @@
 # gamai-evals
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732648.svg)](https://doi.org/10.5281/zenodo.24732648)
+
 Evaluation harness for GUI grounding and tool-calling, with an honest contract: every number states its dataset, tolerance, and what it does **not** prove.
 
 ## What is here
